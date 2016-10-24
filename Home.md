@@ -7,4 +7,5 @@ Welcome to the Ecoban wiki!
 ##Planification
 
 ##Minutes
-Here you can find all the minutes of the meeting of the company.
+Here you can find all the minutes of the meeting of the company. <br>
+* [Minutes 24-Oct-2016](https://drive.google.com/open?id=0BxFuT4d1YdK4eVp2RVFhWVdlVFk)
