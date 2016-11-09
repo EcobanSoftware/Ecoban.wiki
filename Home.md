@@ -2,7 +2,9 @@ Welcome to the Ecoban wiki!
 
 ##Requirement capture
 
-##Requirement Analaysis
+##Analaysis
+
+##Design
 
 ##Planification
 
