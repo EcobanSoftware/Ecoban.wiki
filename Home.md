@@ -13,6 +13,8 @@ Here there is the planning of the proyect following the Unified Developing Proce
 
 ##Design
 
+[Iteration 1 - Design](https://drive.google.com/file/d/0B-4jJ4RywlykbnJyaTNxWnRUYzg/view)
+
 ##Planification
 
 ##Minutes
