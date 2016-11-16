@@ -10,6 +10,7 @@ Here there is the planning of the proyect following the Unified Developing Proce
 ##Analysis
 
 [Iteration 1 - Analysis](https://drive.google.com/open?id=0B-4jJ4RywlykZTdVdy1kaXZpYTA)
+[Iteration 2 - Analysis](https://drive.google.com/open?id=0B-4jJ4RywlykVERYaTNOTDNEekU)
 
 ##Design
 
