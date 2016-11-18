@@ -14,7 +14,7 @@ Here there is the planning of the proyect following the Unified Developing Proce
 
 ##Design
 
-[Iteration 1 - Design](https://drive.google.com/file/d/0B-4jJ4RywlykbnJyaTNxWnRUYzg/view)
+[Iteration 1 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykUGl5ZmpuaGI0LUE)
 
 ##Planification
 
