@@ -6,7 +6,10 @@ Here there is the planning of the proyect following the Unified Developing Proce
 
 ##Software Processes Specification
 
-[Human Resource Management Process](https://drive.google.com/open?id=0B8WP1uSr9PJoT0FDV21pdThKa0U)
+[Human Resource Management Process](https://drive.google.com/open?id=0B8WP1uSr9PJoT0FDV21pdThKa0U)<br>
+[Infraestructure Management Process](https://drive.google.com/open?id=0B8WP1uSr9PJoMHN3UFNIX2xXTEE) <br>
+[Project Assessment and Control Process](https://drive.google.com/open?id=0B8WP1uSr9PJoMFdxLUdFUTh4ZEU) <br>
+[Supply Process](https://drive.google.com/open?id=0B8WP1uSr9PJoaVFMUk42MUJFc00)
 
 ##Requirement capture
 [Requirement capture](https://drive.google.com/open?id=0BxFuT4d1YdK4aTNya0wzNnBDMG8)
