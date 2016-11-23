@@ -4,6 +4,10 @@ Welcome to the Ecoban wiki!
 Here there is the planning of the proyect following the Unified Developing Process.<br>
 [UDP Planning](https://drive.google.com/open?id=0BxFuT4d1YdK4bFhFVGx1RzhzeW8)
 
+##Software Processes Specification
+
+[Human Resource Management Process](https://drive.google.com/open?id=0B8WP1uSr9PJoT0FDV21pdThKa0U)
+
 ##Requirement capture
 [Requirement capture](https://drive.google.com/open?id=0BxFuT4d1YdK4aTNya0wzNnBDMG8)
 
@@ -24,8 +28,6 @@ Here there is the planning of the proyect following the Unified Developing Proce
 [Iteration 5 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykYjEzVnBYQ0VkUjg)
 
 ##Planification
-
-[Plannification of the project and Assumptions](https://drive.google.com/open?id=0BxFuT4d1YdK4bFhFVGx1RzhzeW8)
 
 ##Minutes
 Here you can find all the minutes of the meeting of the company. <br>
