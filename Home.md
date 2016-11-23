@@ -25,6 +25,8 @@ Here there is the planning of the proyect following the Unified Developing Proce
 
 ##Planification
 
+[Plannification of the project and assumptions taken](https://drive.google.com/open?id=0BxFuT4d1YdK4bFhFVGx1RzhzeW8)
+
 ##Minutes
 Here you can find all the minutes of the meeting of the company. <br>
 * [Minutes 24-Oct-2016](https://drive.google.com/open?id=0BxFuT4d1YdK4eVp2RVFhWVdlVFk)
