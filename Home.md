@@ -30,7 +30,7 @@ Here there is the planning of the proyect following the Unified Developing Proce
 [Iteration 4 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykMVExRDNjdUhNUDQ) <br>
 [Iteration 5 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykYjEzVnBYQ0VkUjg)
 
-##Quality
+##Quality Specification
 
 [Quality Characteristics](https://drive.google.com/open?id=0BwY-F8RfBiV8cDJWcncxMmx5RUE)<br>
 [Maturity Evaluation](https://drive.google.com/open?id=0B-4jJ4RywlykVzZyRkZRbFBGakU)<br>
