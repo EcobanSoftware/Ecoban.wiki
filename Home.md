@@ -30,7 +30,11 @@ Here there is the planning of the proyect following the Unified Developing Proce
 [Iteration 4 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykMVExRDNjdUhNUDQ) <br>
 [Iteration 5 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykYjEzVnBYQ0VkUjg)
 
-##Planification
+##Quality
+
+[Quality Characteristics](https://drive.google.com/open?id=0BwY-F8RfBiV8cDJWcncxMmx5RUE)<br>
+[Maturity Evaluation](https://drive.google.com/open?id=0B-4jJ4RywlykVzZyRkZRbFBGakU)<br>
+[Requirement Verification and Validation](https://drive.google.com/open?id=0BwY-F8RfBiV8LWVTRk0taUw1ck0)
 
 ##Minutes
 Here you can find all the minutes of the meeting of the company. <br>
