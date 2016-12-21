@@ -30,6 +30,9 @@ Here there is the planning of the proyect following the Unified Developing Proce
 [Iteration 4 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykMVExRDNjdUhNUDQ) <br>
 [Iteration 5 - Design](https://drive.google.com/open?id=0B-4jJ4RywlykYjEzVnBYQ0VkUjg)
 
+##Testing
+[Testing repository](https://github.com/EcobanSoftware/Ecoban_testing)
+
 ##Configuration Management
 
 [Configuration Management Plan](https://drive.google.com/open?id=0B8WP1uSr9PJoRmktNWIyc19oSlE)
